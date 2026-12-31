@@ -7,7 +7,7 @@ DeployTrack
 Development
 
 ## Deployment Status
-Successful
+Running
 
 ## Version
 v1.0.0
